@@ -9,8 +9,8 @@ PASS robots meta
 PASS og:title = Conoce tus derechos en Arizona: qué hacer y ayuda legal
 PASS og:description = Qué hacer si llega inmigración y dónde encontrar ayuda legal gratuita 
 PASS og:type = website
-PASS og:url = https://brianallengit.github.io/conoce-tus-derechos-az/
-PASS og:image = https://brianallengit.github.io/conoce-tus-derechos-az/og-image.png
+PASS og:url = https://camino.earth/conoce-tus-derechos-az/
+PASS og:image = https://camino.earth/conoce-tus-derechos-az/og-image.png
 PASS og:image:alt = Conoce tus derechos, Arizona: qué hacer y dónde encontrar ayuda. Know 
 PASS og:locale = es_US
 PASS og:locale:alternate = en_US
@@ -46,7 +46,7 @@ PASS JSON-LD @id references resolve
 PASS no FAQPage/HowTo (page has no real FAQ markup)
 PASS JSON-LD name/description match visible title/description
 PASS no real name in HTML (apart from the planned github.io host, same as Fresh Start)
-PASS self-test: a personal-name path on the host is not exempt (https://brianallengit.github.io/brian-allen/ still fails)
+PASS self-test: a personal-name path on the host is not exempt (https://camino.earth/brian-allen/ still fails)
 PASS robots.txt allows all and names sitemap
 PASS sitemap.xml loc and alternates
 PASS llms.txt starts with H1
