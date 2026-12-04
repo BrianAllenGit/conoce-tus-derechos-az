@@ -2,7 +2,7 @@
 
 Checklist mirrors Brian's website definition of done (vault: `me/working-together/web-definition-of-done.md`). Run on 2026-11-27, inside Docker only (Playwright image, axe-core 4.10.2 and Lighthouse 12.2.1 installed in the throwaway container). Re-run with `./tools/audit.sh` (axe, overflow, screenshots) and `./tools/dod.sh` (icons, tag validation, keyboard, text spacing, forced colors, Lighthouse).
 
-Planned address (not live yet): https://brianallengit.github.io/conoce-tus-derechos-az/
+Planned address (not live yet): https://camino.earth/conoce-tus-derechos-az/
 
 ## Language approach (hreflang)
 
@@ -23,10 +23,10 @@ One page, one canonical URL, both languages in the same static HTML. So `es`, `e
 ## 3. Languages
 - [x] English and Spanish, visible ES/EN switch (button accessible names now "ES, Español" and "EN, English" so the visible label is inside the name), `lang` on `<html>` updates (axe run asserts it), hreflang in the head:
 ```html
-<link rel="canonical" href="https://brianallengit.github.io/conoce-tus-derechos-az/">
-<link rel="alternate" hreflang="es" href="https://brianallengit.github.io/conoce-tus-derechos-az/">
-<link rel="alternate" hreflang="en" href="https://brianallengit.github.io/conoce-tus-derechos-az/">
-<link rel="alternate" hreflang="x-default" href="https://brianallengit.github.io/conoce-tus-derechos-az/">
+<link rel="canonical" href="https://camino.earth/conoce-tus-derechos-az/">
+<link rel="alternate" hreflang="es" href="https://camino.earth/conoce-tus-derechos-az/">
+<link rel="alternate" hreflang="en" href="https://camino.earth/conoce-tus-derechos-az/">
+<link rel="alternate" hreflang="x-default" href="https://camino.earth/conoce-tus-derechos-az/">
 ```
 
 ## 4. Search
@@ -59,7 +59,7 @@ FCP 1.2 s, LCP 1.2 s, TBT 0 ms, CLS 0 on the simulated mobile profile. Run again
 ## 8. Trust and safety
 - [x] No cookies, no storage, no analytics, no ads, no third-party requests (audit fails on any external request; 0 seen). Stated on the page and in the footer, including that GitHub Pages may keep visit logs. Strict CSP in a meta tag: `default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'`. A CSP meta tag cannot set `frame-ancestors`; GitHub Pages cannot send headers.
 - [x] Facts come from the ACLU, ACLU of Arizona, ILRC, DOJ EOIR, ICE's detainee locator or each organization's own page, linked with the checked date 2026-11-27 (`docs/SOURCES.md`). No legal content was changed in this pass.
-- [x] No link between Brian's real identity and the clan. The HTML and JSON-LD name no person. Note: the planned host `brianallengit.github.io` contains the GitHub handle, same as Fresh Start Resume, and `LICENSE` in the repo says "Copyright (c) 2026 Brian Allen" (not on the page).
+- [x] No link between Brian's real identity and the clan. The HTML and JSON-LD name no person. Note: since 2026-12-04 the host is `camino.earth`, which no longer contains the GitHub handle (the old github.io address redirects), and `LICENSE` in the repo says "Copyright (c) 2026 Brian Allen" (not on the page).
 
 ## Still open (by hand, at ship time)
 - [ ] Native Spanish speaker read; immigration-law read of the steps; real screen reader pass.

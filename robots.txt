@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://brianallengit.github.io/conoce-tus-derechos-az/sitemap.xml
+Sitemap: https://camino.earth/conoce-tus-derechos-az/sitemap.xml

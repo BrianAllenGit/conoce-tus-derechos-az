@@ -15,8 +15,8 @@
 - The English view is the same page at ?lang=en.
 
 ## Key links
-- Page: https://brianallengit.github.io/conoce-tus-derechos-az/
-- English view: https://brianallengit.github.io/conoce-tus-derechos-az/?lang=en
+- Page: https://camino.earth/conoce-tus-derechos-az/
+- English view: https://camino.earth/conoce-tus-derechos-az/?lang=en
 
 ## Sources used
 - ACLU: https://www.aclu.org/know-your-rights/immigrants-rights

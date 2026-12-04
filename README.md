@@ -2,7 +2,7 @@
 
 Know your rights and where to get help. A free, ad-free, zero-tracking, Spanish-first page (Spanish and English) for immigrants and families in Arizona, with a focus on Tempe and Phoenix.
 
-Status: private draft. Not published. Planned address once shipped: https://brianallengit.github.io/conoce-tus-derechos-az/
+Status: private draft. Not published. Planned address once shipped: https://camino.earth/conoce-tus-derechos-az/
 
 ## What is on the page
 
