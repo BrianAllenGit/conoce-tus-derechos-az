@@ -59,7 +59,7 @@ FCP 1.2 s, LCP 1.2 s, TBT 0 ms, CLS 0 on the simulated mobile profile. Run again
 ## 8. Trust and safety
 - [x] No cookies, no storage, no analytics, no ads, no third-party requests (audit fails on any external request; 0 seen). Stated on the page and in the footer, including that GitHub Pages may keep visit logs. Strict CSP in a meta tag: `default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'`. A CSP meta tag cannot set `frame-ancestors`; GitHub Pages cannot send headers.
 - [x] Facts come from the ACLU, ACLU of Arizona, ILRC, DOJ EOIR, ICE's detainee locator or each organization's own page, linked with the checked date 2026-11-27 (`docs/SOURCES.md`). No legal content was changed in this pass.
-- [x] No link between Brian's real identity and the clan. The HTML and JSON-LD name no person. Note: the planned host `brianallengit.github.io` contains the GitHub handle, same as Fresh Start Resume, and `LICENSE` in the repo says "Copyright (c) 2026 Brian Allen" (not on the page).
+- [x] No link between Brian's real identity and the clan. The HTML and JSON-LD name no person. Note: since 2026-12-04 the host is `camino.earth`, which no longer contains the GitHub handle (the old github.io address redirects), and `LICENSE` in the repo says "Copyright (c) 2026 Brian Allen" (not on the page).
 
 ## Still open (by hand, at ship time)
 - [ ] Native Spanish speaker read; immigration-law read of the steps; real screen reader pass.
