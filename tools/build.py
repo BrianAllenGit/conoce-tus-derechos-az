@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHECKED = "2026-11-27"
 CHECKED_TXT = {"es": "27 de noviembre de 2026", "en": "November 27, 2026"}
 # Sources read on a later day than CHECKED: id -> (iso date, es text, en text)
-CHECKED_LATER = {"azevict": ("2026-12-06", "6 de diciembre de 2026", "December 6, 2026")}
+CHECKED_LATER = {}
 SITE_URL = "https://camino.earth/conoce-tus-derechos-az/"
 
 # id -> (url, Spanish label, English label, what we took from it)
@@ -155,13 +155,6 @@ SOURCES = {
         "International Rescue Committee (IRC) in Phoenix",
         "Phone (602) 433-2440; 4425 West Olive Avenue, Suite 400, Glendale; describes low-cost immigration legal services.",
     ),
-    "azevict": (
-        "https://azevictionhelp.org/es",
-        "AZ Eviction Help, Arizona Bar Foundation (en español)",
-        "AZ Eviction Help, Arizona Bar Foundation (Spanish version)",
-        "LINK ONLY, read on 2026-12-06 (HTTP 200). Home page titled \"Eviction is Complicated. Get Free Help!\", English and Spanish versions, copyright line names the Arizona Bar Foundation. "
-        "No day counts, phone numbers or eligibility rules were copied: those were not read and change by court.",
-    ),
     "azlh": (
         "https://www.azlawhelp.org/",
         "AZLawHelp (Arizona Bar Foundation)",
@@ -228,18 +221,118 @@ ORGS = [
         "site": "https://www.azlawhelp.org/",
         "src": ["azlh"],
     },
-    {
-        "name": "AZ Eviction Help (Arizona Bar Foundation)",
-        "es": "<strong>Si te llegó un aviso de desalojo</strong> o papeles de la corte: herramienta gratuita en español e inglés, del Arizona Bar Foundation. "
-              "Los plazos son cortos, así que ábrela hoy. Los plazos y los requisitos los explica el sitio oficial.",
-        "en": "<strong>If you got an eviction notice</strong> or court papers: a free tool in English and Spanish from the Arizona Bar Foundation. "
-              "Deadlines are short, so open it today. The official site explains the deadlines and requirements.",
-        "phones": [],
-        "site": "https://azevictionhelp.org/",
-        "site_es": "https://azevictionhelp.org/es",
-        "src": ["azevict"],
-    },
 ]
+
+# ---- Eviction help written in our own words. Every fact below was read on EV_CHECKED on the primary pages named in EV_SRC.
+EV_CHECKED = "2026-12-06"
+EV_CHECKED_TXT = {"es": "6 de diciembre de 2026", "en": "December 6, 2026"}
+EV_FORMS_URL = "https://www.azcourts.gov/selfservicecenter/Landlord/Tenant-Disputes-Eviction-Actions/Forms-and-Notices"
+# (es, en) text only, no links: the people reading this should not be sent to outside sites.
+EV_SRC = [
+    ("Leyes de Arizona (A.R.S.) 33-1368, 33-1377 y 12-1178, azleg.gov",
+     "Arizona Revised Statutes (A.R.S.) 33-1368, 33-1377 and 12-1178, azleg.gov"),
+    ("Poder Judicial de Arizona, Centro de Autoservicio: Eviction Actions, Forms and Notices y preguntas frecuentes, azcourts.gov",
+     "Arizona Judicial Branch, Self-Service Center: Eviction Actions, Forms and Notices and FAQs, azcourts.gov"),
+]
+EV = {
+ "es": {
+  "h": "Si recibes un aviso de desalojo",
+  "lead": "No lo ignores. Un aviso todavía no es una orden de la corte, pero los plazos son cortos. Los días se cuentan como días corridos (calendario).",
+  "h_notice": "Qué significa tu aviso",
+  "notices": [
+   "<strong>Aviso de 5 días para pagar la renta.</strong> Tienes 5 días después del aviso por escrito para pagar toda la renta atrasada y el recargo por pago tardío que diga tu contrato escrito. Si pagas a tiempo, sigues con tu contrato.",
+   "<strong>Aviso de 10 días por no cumplir el contrato.</strong> Dice qué se supone que hiciste mal. Si lo arreglas dentro de 10 días, el contrato no termina.",
+   "<strong>Aviso de 5 días por un problema de salud o seguridad.</strong> Igual, pero tienes 5 días para arreglarlo.",
+   "<strong>Segundo aviso por lo mismo.</strong> Si vuelve a pasar algo igual o parecido, el dueño puede ir a la corte 10 días después de avisarte por escrito.",
+   "<strong>Aviso de salida inmediata.</strong> Es para faltas graves que no se pueden arreglar, por ejemplo violencia o drogas en la vivienda. No te da tiempo para arreglarlo.",
+  ],
+  "h_court": "Si el dueño va a la corte",
+  "court": [
+   "Recibes un citatorio (papel de la corte). La audiencia es entre 3 y 6 días después de la fecha del citatorio, y te lo deben entregar por lo menos 2 días antes. Si te lo pegan en la puerta y también te lo mandan por correo certificado, se considera que lo recibiste 3 días después de enviarlo.",
+   "Si el aviso fue de falta grave sin arreglo, la audiencia es a más tardar el tercer día después de que presenten la demanda. Si la corte da la razón al dueño, ordena que salgas entre 12 y 24 horas después.",
+   "Si pierdes en la audiencia, la corte no puede dar la orden para sacarte hasta que pasen 5 días corridos después de la sentencia.",
+  ],
+  "h_do": "Qué hacer ahora",
+  "do": [
+   "<strong>No lo ignores.</strong> Guarda el aviso y el citatorio. Toma foto de todo.",
+   "<strong>Ve a la audiencia, y llega temprano.</strong> Ve a la corte que dice tu citatorio. En una corte de justicia (Justice Court) no tienes que presentar una respuesta por escrito, a menos que el juez te lo pida.",
+   "<strong>Si puedes pagar, paga cuanto antes.</strong> Antes de que el dueño vaya a la corte: la renta atrasada y el recargo del contrato. Después de que presente la demanda: también los honorarios del abogado y los costos de la corte. Después de la sentencia: solo si el dueño quiere aceptarlo.",
+   "<strong>Pide ayuda legal gratis hoy.</strong> Mira abajo.",
+  ],
+  "forms": "Formularios para responder a un desalojo (sitio oficial de los tribunales de Arizona)",
+  "h_help": "Ayuda legal gratuita",
+  "help": "El Poder Judicial de Arizona lista estos programas de ayuda legal gratuita para inquilinos. No son parte de la corte. Llama y pregunta si te pueden ayudar:",
+  "help_li": [
+   ("Community Legal Services", "condados de Maricopa, Mohave, La Paz, Yavapai y Yuma, San Luis, Apache Junction y Queen Creek", "1-800-852-9075", "+18008529075"),
+   ("Southern Arizona Legal Aid", "condados de Apache, Cochise, Gila, Graham, Greenlee, Navajo, Pima, Pinal y Santa Cruz", "1-800-248-6789", "+18002486789"),
+   ("DNA People's Legal Services", "condado de Coconino, Nación Navajo y Nación Hopi", "1-800-789-5781", "+18007895781"),
+  ],
+  "call": "Llamar al",
+  "src": "De dónde viene esta información", "chk": "revisado el",
+  "note": "Esto es información general, no consejo legal.",
+ },
+ "en": {
+  "h": "If you get an eviction notice",
+  "lead": "Do not ignore it. A notice is not yet a court order, but the deadlines are short. Days are counted as calendar days.",
+  "h_notice": "What your notice means",
+  "notices": [
+   "<strong>5-day notice to pay rent.</strong> You have 5 days after the written notice to pay all the past-due rent and the late fee your written lease sets. If you pay in time, you keep your lease.",
+   "<strong>10-day notice for breaking the lease.</strong> It says what you supposedly did wrong. If you fix it within 10 days, the lease does not end.",
+   "<strong>5-day notice for a health or safety problem.</strong> Same idea, but you have 5 days to fix it.",
+   "<strong>Second notice for the same thing.</strong> If something the same or similar happens again, the landlord can go to court 10 days after giving you a written notice.",
+   "<strong>Immediate notice to move out.</strong> This is for serious problems that cannot be fixed, such as violence or drugs at the home. It gives you no time to fix it.",
+  ],
+  "h_court": "If the landlord goes to court",
+  "court": [
+   "You get a summons (a court paper). The hearing is 3 to 6 days after the date of the summons, and it must be served at least 2 days before. If it is posted on your door and also mailed by certified mail, you are treated as having received it 3 days after it is mailed.",
+   "If the notice was for a serious breach with no chance to fix it, the hearing is no later than the third day after the case is filed. If the court sides with the landlord, it orders you out 12 to 24 hours later.",
+   "If you lose at the hearing, the court cannot issue the order to remove you until 5 calendar days after the judgment.",
+  ],
+  "h_do": "What to do now",
+  "do": [
+   "<strong>Do not ignore it.</strong> Keep the notice and the summons. Take photos of everything.",
+   "<strong>Go to the hearing, and arrive early.</strong> Go to the court named on your summons. In Justice Court you do not have to file a written answer unless the judge tells you to.",
+   "<strong>If you can pay, pay as soon as you can.</strong> Before the landlord goes to court: the past-due rent and the late fee in the lease. After the case is filed: also the attorney fees and court costs. After a judgment: only if the landlord chooses to accept it.",
+   "<strong>Ask for free legal help today.</strong> See below.",
+  ],
+  "forms": "Forms to answer an eviction (official Arizona courts site)",
+  "h_help": "Free legal help",
+  "help": "The Arizona Judicial Branch lists these free legal help programs for tenants. They are not part of the court. Call and ask if they can help you:",
+  "help_li": [
+   ("Community Legal Services", "Maricopa, Mohave, La Paz, Yavapai and Yuma counties, San Luis, Apache Junction and Queen Creek", "1-800-852-9075", "+18008529075"),
+   ("Southern Arizona Legal Aid", "Apache, Cochise, Gila, Graham, Greenlee, Navajo, Pima, Pinal and Santa Cruz counties", "1-800-248-6789", "+18002486789"),
+   ("DNA People's Legal Services", "Coconino County, Navajo Nation and Hopi Nation", "1-800-789-5781", "+18007895781"),
+  ],
+  "call": "Call",
+  "src": "Where this information comes from", "chk": "checked on",
+  "note": "This is general information, not legal advice.",
+ },
+}
+
+
+def evict_body(lang, hlevel="h3"):
+    """Inner HTML of the eviction help section (no wrapper, no top heading)."""
+    t = EV[lang]
+    esc = html.escape
+    ul = lambda items: '<ul class="list">%s</ul>' % "".join("<li>%s</li>" % x for x in items)
+    help_ul = '<ul class="list">%s</ul>' % "".join(
+        '<li><strong>%s</strong> (%s). <a class="btn call" href="tel:%s">%s %s</a></li>' % (esc(n), esc(w), tel_, t["call"], num)
+        for n, w, num, tel_ in t["help_li"])
+    src_li = "".join("<li>%s</li>" % esc(s[0 if lang == "es" else 1]) for s in EV_SRC)
+    return (
+        '<p><strong>%s</strong></p><%s>%s</%s>%s<%s>%s</%s>%s<%s>%s</%s>%s'
+        '<div class="calls"><a class="btn secondary" href="%s" rel="noopener noreferrer"%s>%s</a></div>'
+        '<%s>%s</%s><p>%s</p>%s<p class="hint">%s</p>'
+        '<div class="src"><%s>%s</%s><ul>%s</ul><p class="chk">(%s <time datetime="%s">%s</time>)</p></div>'
+    ) % (
+        t["lead"], hlevel, t["h_notice"], hlevel, ul(t["notices"]),
+        hlevel, t["h_court"], hlevel, ul(t["court"]),
+        hlevel, t["h_do"], hlevel, ul(t["do"]),
+        EV_FORMS_URL, ' lang="en"' if lang == "es" else "", esc(t["forms"]),
+        hlevel, t["h_help"], hlevel, t["help"], help_ul, t["note"],
+        hlevel, t["src"], hlevel, src_li, t["chk"], EV_CHECKED, EV_CHECKED_TXT[lang],
+    )
+
 
 E = html.escape
 
@@ -408,6 +501,7 @@ def content(lang):
         ("work", T("En el trabajo", "At work")),
         ("detained", T("Si detienen a alguien", "If someone is detained")),
         ("cards", T("Tarjetas Rojas", "Red Cards")),
+        ("evict", T("Si recibes un aviso de desalojo", "If you get an eviction notice")),
         ("legal", T("Ayuda legal en Arizona", "Legal help in Arizona")),
         ("plan", T("Plan para tu familia", "Family plan")),
         ("about", T("Sobre esta página", "About this page")),
@@ -488,6 +582,9 @@ def content(lang):
             T("Estos botones abren archivos en el sitio oficial del ILRC. Esta página no copia ni guarda sus archivos ni su texto.",
               "These buttons open files on the official ILRC site. This page does not copy or host their files or their text."),
             sources(lang, ["ilrc_red", "ilrc_red_es", "ilrc_red_en"])))
+
+    # Eviction help, our own words
+    sec("evict", EV[lang]["h"], evict_body(lang))
 
     # 8 Legal help
     sec("legal", T("Ayuda legal gratuita o de bajo costo en Arizona", "Free or low-cost legal help in Arizona"),
@@ -663,7 +760,7 @@ def page():
 def sources_md():
     out = ["# Sources", "",
            "Every external fact on the site (organization, phone number, legal claim) with the page it was read on.",
-           "All pages were read on %s. This file is generated by `tools/build.py`; edit the lists there." % CHECKED, "",
+           "All pages were read on %s, except the eviction help section (2026-12-06). This file is generated by `tools/build.py`; edit the lists there." % CHECKED, "",
            "Rule: a phone number is on the site only if it was seen on the organization's own official page on that date.", "",
            "## Organizations and phone numbers", "",
            "| Organization | Phone numbers on the site | Read on |", "|---|---|---|"]
@@ -675,7 +772,20 @@ def sources_md():
     out += ["", "## Source pages and what was taken from each", "", "| # | Source | URL | Facts taken |", "|---|---|---|---|"]
     for n, (k, (url, _es, en, facts)) in enumerate(SOURCES.items(), 1):
         out.append("| %d | %s | %s | %s |" % (n, en, url, facts))
-    out += ["", "## Looked for and left out (could not be verified on %s)" % CHECKED, "",
+    out += ["", "## Eviction help section (read on 2026-12-06)", "",
+            "Written in our own words. No outside organization's text is copied and no outside organization is linked. The only outbound link in this section is the official Arizona courts forms page (azcourts.gov, HTTP 200 on 2026-12-06).", "",
+            "| Fact on the page | Primary source |", "|---|---|",
+            "| 5 days after written notice to pay past-due rent and the late fee in the written lease; paying before filing reinstates the lease; after filing also attorney fees and court costs; after judgment reinstatement is only at the landlord's discretion; \"days\" means calendar days | A.R.S. 33-1368(B), (G): https://www.azleg.gov/ars/33/01368.htm |",
+            "| 10-day notice (breach not fixed in 10 days); 5-day notice for health and safety breaches; second similar breach: filing 10 days after written notice; immediate notice for material and irreparable breach | A.R.S. 33-1368(A): https://www.azleg.gov/ars/33/01368.htm |",
+            "| Summons issued the day of filing; hearing not more than 6 nor less than 3 days after the summons; served at least 2 days before; posting plus certified mail counts as received 3 days after mailing; material and irreparable breach: trial by the third day, restitution ordered 12 to 24 hours later | A.R.S. 33-1377(B), (E): https://www.azleg.gov/ars/33/01377.htm |",
+            "| No writ of restitution until 5 calendar days after judgment | A.R.S. 12-1178(C): https://www.azleg.gov/ars/12/01178.htm |",
+            "| Go to the court named on the Summons; in Justice Court a written answer is not required unless the judge orders it; arrive early to the hearing | Arizona Judicial Branch FAQ: https://www.azcourts.gov/legalinfohub/Legal-Info-FAQs/Legal-Info-FAQs-Landlord-Tenant-Disputes-Eviction-Actions |",
+            "| Free legal help programs for tenants and their phone numbers (Community Legal Services 1-800-852-9075, Southern Arizona Legal Aid 1-800-248-6789, DNA People's Legal Services 1-800-789-5781); \"not part of the court\". The court page prints the first number as \"l-800-852-9075\"; read as 1-800 | Arizona Judicial Branch, Eviction Actions: https://www.azcourts.gov/selfservicecenter/Eviction-Actions |",
+            "| Link to forms (Answer, Counterclaim, instructions) | Arizona Judicial Branch, Forms and Notices: https://www.azcourts.gov/selfservicecenter/Landlord/Tenant-Disputes-Eviction-Actions/Forms-and-Notices |",
+            "",
+            "Left out as unverified: what happens if you do not come to the hearing, how and when to appeal, the exact contents of an answer, income limits for the legal help programs, and how a landlord must deliver each notice. Not found on the primary pages read.",
+            "The azevictionhelp.org link (Arizona Bar Foundation) was removed: outside organizations' sites are not linked.",
+            "", "## Looked for and left out (could not be verified on %s)" % CHECKED, "",
             "- National Immigration Law Center (NILC): nilc.org answered every request with HTTP 403 to the automated check, so no NILC text or link is used. "
             "A person should open nilc.org in a browser and decide whether to add a link.",
             "- ILRC English \"Family Preparedness Plan\" landing page (ilrc.org/resources/family-preparedness-plan): HTTP 403. "
