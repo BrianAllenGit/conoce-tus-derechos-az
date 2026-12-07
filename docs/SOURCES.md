@@ -15,6 +15,7 @@ Rule: a phone number is on the site only if it was seen on the organization's ow
 | Catholic Charities Community Services | 602-749-4415, 855-316-2229 (toll-free) | https://www.catholiccharitiesaz.org/immigration-legal-services |
 | International Rescue Committee (IRC) Phoenix | (602) 433-2440 | https://www.rescue.org/united-states/phoenix-az |
 | AZLawHelp (Arizona Bar Foundation) | 866-637-5341 | https://www.azlawhelp.org/ |
+| AZ Eviction Help (Arizona Bar Foundation) |  | https://azevictionhelp.org/es |
 | U.S. Department of Justice, EOIR automated case information | 1-800-898-7180 | https://www.justice.gov/eoir/customer-service-initiatives |
 
 ## Source pages and what was taken from each
@@ -43,7 +44,8 @@ Rule: a phone number is on the site only if it was seen on the organization's ow
 | 20 | Friendly House: Immigration and Legal Services | https://friendlyhouse.org/immigration-legal-services/ | Phone 602-416-7200; 802 S. 1st Ave, Suite 1, Phoenix; describes its services as affordable. |
 | 21 | Catholic Charities Community Services: Immigration Legal Services | https://www.catholiccharitiesaz.org/immigration-legal-services | Phones 602-749-4415 and toll-free 855-316-2229; 5151 N. 19th Avenue, Phoenix; deportation defense and asylum listed; staff includes DOJ accredited representatives. |
 | 22 | International Rescue Committee (IRC) in Phoenix | https://www.rescue.org/united-states/phoenix-az | Phone (602) 433-2440; 4425 West Olive Avenue, Suite 400, Glendale; describes low-cost immigration legal services. |
-| 23 | AZLawHelp (Arizona Bar Foundation) | https://www.azlawhelp.org/ | Phone 866-637-5341 to check if you qualify for free or reduced fee legal help. |
+| 23 | AZ Eviction Help, Arizona Bar Foundation (Spanish version) | https://azevictionhelp.org/es | LINK ONLY, read on 2026-12-06 (HTTP 200). Home page titled "Eviction is Complicated. Get Free Help!", English and Spanish versions, copyright line names the Arizona Bar Foundation. No day counts, phone numbers or eligibility rules were copied: those were not read and change by court. |
+| 24 | AZLawHelp (Arizona Bar Foundation) | https://www.azlawhelp.org/ | Phone 866-637-5341 to check if you qualify for free or reduced fee legal help. |
 
 ## Looked for and left out (could not be verified on 2026-11-27)
 
