@@ -12,6 +12,8 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHECKED = "2026-11-27"
 CHECKED_TXT = {"es": "27 de noviembre de 2026", "en": "November 27, 2026"}
+# Sources read on a later day than CHECKED: id -> (iso date, es text, en text)
+CHECKED_LATER = {"azevict": ("2026-12-06", "6 de diciembre de 2026", "December 6, 2026")}
 SITE_URL = "https://brianallengit.github.io/conoce-tus-derechos-az/"
 
 # id -> (url, Spanish label, English label, what we took from it)
@@ -153,6 +155,13 @@ SOURCES = {
         "International Rescue Committee (IRC) in Phoenix",
         "Phone (602) 433-2440; 4425 West Olive Avenue, Suite 400, Glendale; describes low-cost immigration legal services.",
     ),
+    "azevict": (
+        "https://azevictionhelp.org/es",
+        "AZ Eviction Help, Arizona Bar Foundation (en español)",
+        "AZ Eviction Help, Arizona Bar Foundation (Spanish version)",
+        "LINK ONLY, read on 2026-12-06 (HTTP 200). Home page titled \"Eviction is Complicated. Get Free Help!\", English and Spanish versions, copyright line names the Arizona Bar Foundation. "
+        "No day counts, phone numbers or eligibility rules were copied: those were not read and change by court.",
+    ),
     "azlh": (
         "https://www.azlawhelp.org/",
         "AZLawHelp (Arizona Bar Foundation)",
@@ -219,6 +228,17 @@ ORGS = [
         "site": "https://www.azlawhelp.org/",
         "src": ["azlh"],
     },
+    {
+        "name": "AZ Eviction Help (Arizona Bar Foundation)",
+        "es": "<strong>Si te llegó un aviso de desalojo</strong> o papeles de la corte: herramienta gratuita en español e inglés, del Arizona Bar Foundation. "
+              "Los plazos son cortos, así que ábrela hoy. Los plazos y los requisitos los explica el sitio oficial.",
+        "en": "<strong>If you got an eviction notice</strong> or court papers: a free tool in English and Spanish from the Arizona Bar Foundation. "
+              "Deadlines are short, so open it today. The official site explains the deadlines and requirements.",
+        "phones": [],
+        "site": "https://azevictionhelp.org/",
+        "site_es": "https://azevictionhelp.org/es",
+        "src": ["azevict"],
+    },
 ]
 
 E = html.escape
@@ -236,8 +256,9 @@ def sources(lang, ids, level=3):
         if lang == "en" and i in ("aclu_es", "acluaz_work_es"):
             continue
         url, es, en, _ = SOURCES[i]
+        iso, d_es, d_en = CHECKED_LATER.get(i, (CHECKED, CHECKED_TXT["es"], CHECKED_TXT["en"]))
         li.append('<li>%s <span class="chk">(%s <time datetime="%s">%s</time>)</span></li>'
-                  % (ext(url, E(es if lang == "es" else en)), chk, CHECKED, CHECKED_TXT[lang]))
+                  % (ext(url, E(es if lang == "es" else en)), chk, iso, d_es if lang == "es" else d_en))
     return '<div class="src"><h%d>%s</h%d><ul>%s</ul></div>' % (level, head, level, "".join(li))
 
 
@@ -297,7 +318,7 @@ def orgs(lang):
             ph.append('<a class="btn call" href="tel:%s">%s</a>' % (tel, E(label)))
         out.append(
             '<article class="org"><h4>%s</h4><p>%s</p><div class="calls">%s</div><p class="orgweb">%s: %s</p>%s</article>'
-            % (E(o["name"]), o[lang], "".join(ph), web, ext(o["site"], E(o["site"].split("/")[2].replace("www.", ""))), sources(lang, o["src"], 5))
+            % (E(o["name"]), o[lang], "".join(ph), web, ext(o.get("site_es", o["site"]) if lang == "es" else o["site"], E(o["site"].split("/")[2].replace("www.", ""))), sources(lang, o["src"], 5))
         )
     return "".join(out)
 
