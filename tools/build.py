@@ -261,7 +261,7 @@ EV = {
   ],
   "forms": "Formularios para responder a un desalojo (sitio oficial de los tribunales de Arizona)",
   "h_help": "Ayuda legal gratuita",
-  "help": "El Poder Judicial de Arizona lista estos programas de ayuda legal gratuita para inquilinos. No son parte de la corte. Llama y pregunta si te pueden ayudar:",
+  "help": 'El <a href="https://www.azcourts.gov/selfservicecenter/Eviction-Actions" rel="noopener noreferrer">Poder Judicial de Arizona</a> lista estos programas de ayuda legal gratuita para inquilinos. No son parte de la corte. Llama y pregunta si te pueden ayudar:',
   "help_li": [
    ("Community Legal Services", "condados de Maricopa, Mohave, La Paz, Yavapai y Yuma, San Luis, Apache Junction y Queen Creek", "1-800-852-9075", "+18008529075"),
    ("Southern Arizona Legal Aid", "condados de Apache, Cochise, Gila, Graham, Greenlee, Navajo, Pima, Pinal y Santa Cruz", "1-800-248-6789", "+18002486789"),
@@ -297,7 +297,7 @@ EV = {
   ],
   "forms": "Forms to answer an eviction (official Arizona courts site)",
   "h_help": "Free legal help",
-  "help": "The Arizona Judicial Branch lists these free legal help programs for tenants. They are not part of the court. Call and ask if they can help you:",
+  "help": '<a href="https://www.azcourts.gov/selfservicecenter/Eviction-Actions" rel="noopener noreferrer">The Arizona Judicial Branch</a> lists these free legal help programs for tenants. They are not part of the court. Call and ask if they can help you:',
   "help_li": [
    ("Community Legal Services", "Maricopa, Mohave, La Paz, Yavapai and Yuma counties, San Luis, Apache Junction and Queen Creek", "1-800-852-9075", "+18008529075"),
    ("Southern Arizona Legal Aid", "Apache, Cochise, Gila, Graham, Greenlee, Navajo, Pima, Pinal and Santa Cruz counties", "1-800-248-6789", "+18002486789"),
